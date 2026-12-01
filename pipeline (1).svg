@@ -1,0 +1,14 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 120' width='900' height='120' role='img' aria-label='Pipeline: detect, decide, explain'>
+<style>
+.b{fill:#161b22;stroke:#30363d;stroke-width:2;animation:h 3s infinite}
+.d{stroke:#58a6ff;stroke-width:3;stroke-dasharray:8 8;animation:m 1s linear infinite}
+@keyframes h{0%,30%{stroke:#58a6ff}45%,100%{stroke:#30363d}}
+@keyframes m{to{stroke-dashoffset:-16}}
+</style>
+<rect width='900' height='120' rx='12' fill='#0d1117'/>
+<rect class='b' style='animation-delay:0s' x='30' y='25' width='200' height='70' rx='10'/><text x='130' y='56' text-anchor='middle' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='20' font-weight='700' fill='#f0f6fc'>Detect</text><text x='130' y='80' text-anchor='middle' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='14' fill='#8b949e'>LSTM model</text>
+<line class='d' x1='238' y1='60' x2='342' y2='60'/>
+<rect class='b' style='animation-delay:1s' x='350' y='25' width='200' height='70' rx='10'/><text x='450' y='56' text-anchor='middle' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='20' font-weight='700' fill='#f0f6fc'>Decide</text><text x='450' y='80' text-anchor='middle' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='14' fill='#8b949e'>Agent layer</text>
+<line class='d' x1='558' y1='60' x2='662' y2='60'/>
+<rect class='b' style='animation-delay:2s' x='670' y='25' width='200' height='70' rx='10'/><text x='770' y='56' text-anchor='middle' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='20' font-weight='700' fill='#f0f6fc'>Explain</text><text x='770' y='80' text-anchor='middle' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='14' fill='#8b949e'>LLM</text>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 280' width='1000' height='280' role='img' aria-label='Rithanyaa R, aspiring AI Engineer'>
+<style>
+.s{stroke:#58a6ff;stroke-width:1.6;fill:none;stroke-dasharray:14 186;animation:f 2.6s linear infinite}
+.n{fill:#0d1117;stroke:#58a6ff;stroke-width:2;animation:p 2.6s ease-in-out infinite}
+.a{animation:i 1s ease-out both}
+.l{transform-box:fill-box;transform-origin:left;animation:g 1.4s .5s ease-out both}
+@keyframes f{from{stroke-dashoffset:200}to{stroke-dashoffset:0}}
+@keyframes p{50%{fill:#58a6ff}}
+@keyframes i{from{opacity:0;transform:translateY(12px)}}
+@keyframes g{from{transform:scaleX(0)}}
+</style>
+<rect width='1000' height='280' rx='16' fill='#0d1117'/>
+<line x1='660' y1='80' x2='745' y2='55' stroke='#21304a'/>
+<line x1='660' y1='80' x2='745' y2='112' stroke='#21304a'/>
+<line x1='660' y1='80' x2='745' y2='168' stroke='#21304a'/>
+<line x1='660' y1='80' x2='745' y2='225' stroke='#21304a'/>
+<line x1='660' y1='140' x2='745' y2='55' stroke='#21304a'/>
+<line x1='660' y1='140' x2='745' y2='112' stroke='#21304a'/>
+<line x1='660' y1='140' x2='745' y2='168' stroke='#21304a'/>
+<line x1='660' y1='140' x2='745' y2='225' stroke='#21304a'/>
+<line x1='660' y1='200' x2='745' y2='55' stroke='#21304a'/>
+<line x1='660' y1='200' x2='745' y2='112' stroke='#21304a'/>
+<line x1='660' y1='200' x2='745' y2='168' stroke='#21304a'/>
+<line x1='660' y1='200' x2='745' y2='225' stroke='#21304a'/>
+<line x1='745' y1='55' x2='830' y2='55' stroke='#21304a'/>
+<line x1='745' y1='55' x2='830' y2='112' stroke='#21304a'/>
+<line x1='745' y1='55' x2='830' y2='168' stroke='#21304a'/>
+<line x1='745' y1='55' x2='830' y2='225' stroke='#21304a'/>
+<line x1='745' y1='112' x2='830' y2='55' stroke='#21304a'/>
+<line x1='745' y1='112' x2='830' y2='112' stroke='#21304a'/>
+<line x1='745' y1='112' x2='830' y2='168' stroke='#21304a'/>
+<line x1='745' y1='112' x2='830' y2='225' stroke='#21304a'/>
+<line x1='745' y1='168' x2='830' y2='55' stroke='#21304a'/>
+<line x1='745' y1='168' x2='830' y2='112' stroke='#21304a'/>
+<line x1='745' y1='168' x2='830' y2='168' stroke='#21304a'/>
+<line x1='745' y1='168' x2='830' y2='225' stroke='#21304a'/>
+<line x1='745' y1='225' x2='830' y2='55' stroke='#21304a'/>
+<line x1='745' y1='225' x2='830' y2='112' stroke='#21304a'/>
+<line x1='745' y1='225' x2='830' y2='168' stroke='#21304a'/>
+<line x1='745' y1='225' x2='830' y2='225' stroke='#21304a'/>
+<line x1='830' y1='55' x2='915' y2='110' stroke='#21304a'/>
+<line x1='830' y1='55' x2='915' y2='170' stroke='#21304a'/>
+<line x1='830' y1='112' x2='915' y2='110' stroke='#21304a'/>
+<line x1='830' y1='112' x2='915' y2='170' stroke='#21304a'/>
+<line x1='830' y1='168' x2='915' y2='110' stroke='#21304a'/>
+<line x1='830' y1='168' x2='915' y2='170' stroke='#21304a'/>
+<line x1='830' y1='225' x2='915' y2='110' stroke='#21304a'/>
+<line x1='830' y1='225' x2='915' y2='170' stroke='#21304a'/>
+<line class='s' style='animation-delay:-1.35s' x1='745' y1='55' x2='830' y2='225'/>
+<line class='s' style='animation-delay:-0.94s' x1='745' y1='112' x2='830' y2='225'/>
+<line class='s' style='animation-delay:-2.03s' x1='660' y1='140' x2='745' y2='168'/>
+<line class='s' style='animation-delay:-2.15s' x1='745' y1='225' x2='830' y2='112'/>
+<line class='s' style='animation-delay:-0.68s' x1='830' y1='112' x2='915' y2='110'/>
+<line class='s' style='animation-delay:-2.45s' x1='660' y1='140' x2='745' y2='55'/>
+<line class='s' style='animation-delay:-0.07s' x1='660' y1='80' x2='745' y2='168'/>
+<line class='s' style='animation-delay:-1.67s' x1='830' y1='55' x2='915' y2='170'/>
+<line class='s' style='animation-delay:-0.68s' x1='660' y1='80' x2='745' y2='55'/>
+<line class='s' style='animation-delay:-0.71s' x1='745' y1='55' x2='830' y2='55'/>
+<line class='s' style='animation-delay:-0.43s' x1='745' y1='112' x2='830' y2='112'/>
+<line class='s' style='animation-delay:-0.75s' x1='660' y1='200' x2='745' y2='112'/>
+<line class='s' style='animation-delay:-2.26s' x1='660' y1='80' x2='745' y2='112'/>
+<line class='s' style='animation-delay:-2.50s' x1='660' y1='140' x2='745' y2='225'/>
+<circle class='n' style='animation-delay:0.0s' cx='660' cy='80' r='9'/>
+<circle class='n' style='animation-delay:0.0s' cx='660' cy='140' r='9'/>
+<circle class='n' style='animation-delay:0.0s' cx='660' cy='200' r='9'/>
+<circle class='n' style='animation-delay:0.45s' cx='745' cy='55' r='9'/>
+<circle class='n' style='animation-delay:0.45s' cx='745' cy='112' r='9'/>
+<circle class='n' style='animation-delay:0.45s' cx='745' cy='168' r='9'/>
+<circle class='n' style='animation-delay:0.45s' cx='745' cy='225' r='9'/>
+<circle class='n' style='animation-delay:0.9s' cx='830' cy='55' r='9'/>
+<circle class='n' style='animation-delay:0.9s' cx='830' cy='112' r='9'/>
+<circle class='n' style='animation-delay:0.9s' cx='830' cy='168' r='9'/>
+<circle class='n' style='animation-delay:0.9s' cx='830' cy='225' r='9'/>
+<circle class='n' style='animation-delay:1.35s' cx='915' cy='110' r='9'/>
+<circle class='n' style='animation-delay:1.35s' cx='915' cy='170' r='9'/>
+<text class='a' x='56' y='120' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='56' font-weight='700' fill='#f0f6fc'>Rithanyaa R</text>
+<rect class='l' x='58' y='140' width='300' height='4' rx='2' fill='#58a6ff'/>
+<text class='a' style='animation-delay:.4s' x='58' y='184' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='24' fill='#c9d1d9'>Aspiring AI Engineer</text>
+<text class='a' style='animation-delay:.8s' x='58' y='218' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='17' fill='#8b949e'>Machine Learning · LLMs · Agentic AI</text>
+</svg>

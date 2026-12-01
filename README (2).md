@@ -52,12 +52,6 @@ Third-year B.Tech student in Artificial Intelligence and Machine Learning at Sri
 
 **Core Concepts:** Data Structures & Algorithms · OOP · DBMS · Problem Solving
 
-## Achievements
-
-- Qualified for Round 2 of TCS CodeVita Season 13
-- Participated in the international-level Hackathon 360\* 3.0
-- Participated in a national-level hackathon (Hogwarts Legacy)
-
 ## Certifications
 
 - Computer Vision Application Development with Azure Cognitive Services, Microsoft (Coursera)
